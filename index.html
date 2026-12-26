@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SELLTIK prototype</title>
+<meta name="claude:search" content="Clickable prototype of SELLTIK, a video-first social marketplace for Mali. Shopper app with SMS sign-in, a swipeable product video feed with double-tap likes, comments and sharing, store pages, search, product pages with reviews, chat with phone numbers hidden, bag and checkout with Orange Money, Moov Money or pay on delivery, delivery tracking on a map with a delivery code, returns, and live shopping with virtual gifts. Merchant app with orders, delivery-code keypad, prepaid commission wallet, adding products, posting videos and going live. Admin with dashboard, merchant approvals, orders, returns, payouts and reconciliation, content moderation and commission settings. French and English.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+ <div class="brand"><svg class="mark" viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#0FA38F"/><path d="M14 13.5l14 6.5-14 6.5z" fill="#fff"/><path d="M11 30.5c3 1.6 6 2.2 9 2.2" stroke="#F5B43C" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg><span>SELL<b>TIK</b></span></div>
+ <span class="tag">Prototype</span><span class="sp"></span>
+ <div class="seg" id="lang"><button data-a="lang" data-v="en">EN</button><button data-a="lang" data-v="fr">FR</button></div>
+ <button class="ghost notesbtn" data-a="notes" id="btn-notes" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 4h11l3 3v13H5z"/><path d="M9 10h6M9 14h6"/></svg>Build notes</button>
+ <button class="ghost" data-a="reset" id="btn-reset">Restart</button>
+</div></header>
+<main class="wrap">
+ <section class="hero">
+  <div><div class="kick" id="page-k"></div><h1 id="page-h"></h1><p id="page-p"></p>
+   <div class="herocta"><button class="playbtn" data-a="d-play"><span class="pi"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5l12 7-12 7z"/></svg></span><span><b id="d-play-t">Play the guided demo</b><small id="d-play-s">About 2 minutes</small></span></button></div>
+   <div class="feat" id="feat"></div><p class="note" id="note"></p></div>
+  <ul class="tour" id="tour"></ul>
+ </section>
+ <div class="vtabs-page" id="vtabs"></div>
+ <div class="stage">
+  <div class="col" id="cS"><h2 id="h-S"><i></i>Shopper app</h2><div class="bnote" id="n-S" hidden></div><div class="phone"><div class="scr" id="S"></div></div></div>
+  <div class="col" id="cM"><h2 id="h-M"><i></i>Merchant app</h2><div class="bnote" id="n-M" hidden></div><div class="phone android"><div class="scr" id="M"></div></div></div>
+  <div class="col colA" id="cA"><h2 id="h-A"><i></i><span id="h-At">SELLTIK admin</span></h2><div class="bnote wide" id="n-A" hidden></div><div class="admin" id="A"></div></div>
+ </div>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="platform.js"></script>
+<script src="demo.js"></script>
+<script src="notes.js"></script>
+</body>
+</html>
